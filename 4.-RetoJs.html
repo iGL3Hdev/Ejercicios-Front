@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        let nombre = "Carlos";
+        let edad = 52;
+        let programacion = true;
+
+        let persona = {
+            nombre: "Carlos", 
+            edad: 52,
+            programacion:true,
+
+        };
+
+        let intereses = ["deporte", "estudiar", "programar"];
+
+        function mostrarInfo(persona){
+
+            document.writeln("El nombre de la persona es: " + persona.nombre + "<br>");
+            document.writeln("La edad de la persona es: " + persona.edad + "<br>");
+            document.writeln("le gusta la programación ?" + persona.programacion + "<br>");
+        }
+
+        mostrarInfo(persona);
+
+    </script>
+</body>
+</html>

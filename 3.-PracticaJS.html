@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="alert('¡Hola, mundo!')">Haz click en el botón</button>
+    <br><br>
+    <button id="miBoton">Pulsa aquí</button>
+    <br><br>
+
+    <ul>
+        <li>Elemento1</li>
+        <li>Elemento2</li>
+        <li>Elemento3</li>
+
+    </ul>
+
+        <script>
+
+        let edad = 25;
+
+        let contador = 0;
+
+        edad = edad+1;
+
+        document.writeln(edad + "<br>");
+
+        
+
+        let nombre = "Alice";
+
+        document.writeln(nombre+"<br>");
+
+        
+        const PI = 3.1415;
+        document.writeln(PI + "<br>");
+
+        document.writeln(PI + edad + "<br>");
+
+        let persona = {
+            nombre:"Alice",
+            edad:30,
+            esEstudiante:true
+
+        }
+
+        document.writeln(persona.nombre + " tiene una edad de:  " + persona.edad + "años, y además es estudiante " + persona.esEstudiante +"<br>");
+
+        let frutas = ["manzana", "pera", "cereza"];
+        document.writeln(frutas + "<br>");
+        document.writeln(frutas[0] + "<br>");
+        frutas.push("naranja" + "<br>");
+
+        document.writeln(frutas);
+
+        function saludar(){
+            document.writeln("Hola mundo" + "<br>")
+        }
+        saludar();
+
+
+        for(let i = 1; i <= 5; i++){
+            document.writeln(i + "<br>");
+        }
+
+        let sumar = 0;
+
+        while(sumar < 5){
+            document.writeln("Hola" + "<br>");
+            sumar++;
+        }
+
+        let numeros = [1, 2, 3, 4, 5];
+        for(let i = 0; i < numeros.length; i++){
+            if(numeros[i] === 3){
+                document.writeln([i + 1]);
+                document.writeln("numero encontrado" + "<br>");
+                break;
+            }
+        }
+
+        for(let i = 1; i <= 5; i++){
+            if(i%2===0){
+                continue;
+            }
+            document.writeln(i + "<br>");
+        }
+
+        function saludar(nombre){
+
+            document.writeln(`Hola, ${nombre}`);
+
+        }
+
+        saludar("Carlos" +"<br>");
+
+        const despedirse = function(){
+
+            document.writeln("¡Adios, mundo!" + "<br>");
+
+        }
+
+        despedirse();
+
+
+
+        function suma(a, b){
+            return a + b;
+        }
+
+        let resultado = suma(3, 5);
+
+        document.writeln(resultado + "<br>");
+
+
+        //--------------------------------------------------------
+
+        const boton = document.getElementById('miBoton');
+        boton.addEventListener('click', function(){
+            alert('¡Boton clickeado!');
+        })
+
+        let elementosLi = document.querySelectorAll('li');
+
+        elementosLi.forEach(function(el){
+            document.writeln(el.textContent + "<br>");
+        })
+
+    </script>
+
+    
+</body>
+</html>
